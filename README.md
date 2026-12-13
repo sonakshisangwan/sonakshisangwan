@@ -56,9 +56,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FADADD?style=for-the-badge&logo=linkedin&logoColor=B56584)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![YouTube](https://img.shields.io/badge/YouTube-F8C8DC?style=for-the-badge&logo=youtube&logoColor=B56584)](https://youtube.com/@YOUR_YOUTUBE)
-[![Email](https://img.shields.io/badge/Email-FFC2D4?style=for-the-badge&logo=gmail&logoColor=B56584)](mailto:your.email@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FADADD?style=for-the-badge&logo=linkedin&logoColor=B56584)](https://www.linkedin.com/in/sonakshi-sangwan-37b78920a/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-F8C8DC?style=for-the-badge&logo=leetcode&logoColor=B56584)](https://leetcode.com/u/sonakshisangwan)
+[![Discord](https://img.shields.io/badge/Discord-FFC2D4?style=for-the-badge&logo=discord&logoColor=B56584)](https://discord.com/users/YOUR_DISCORD_ID)
 
 <br>
 
